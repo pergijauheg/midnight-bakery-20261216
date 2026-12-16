@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Midnight Bakery — 6 counters, 48 differences, magnifier &amp; hints</title>
+<meta name="description" content="A spot-the-difference game in a bakery that never closes: six counters, 48 fair differences, a magnifier lens, limited hints, streaks and a running clock.">
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #1d110a;
+    display: flex; align-items: center; justify-content: center;
+    font-family: Georgia, 'Times New Roman', serif;
+  }
+  #wrap { width: min(1280px, 100vw); }
+  canvas {
+    display: block; width: 100%; height: auto;
+    border-radius: 10px;
+    box-shadow: 0 18px 60px rgba(0,0,0,0.55);
+    cursor: crosshair;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="800" aria-label="The Midnight Bakery spot-the-difference game"></canvas>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
